@@ -1,0 +1,127 @@
+:root {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --card-border: #333;
+}
+
+body.light-mode {
+    --bg-color: #ffffff;
+    --text-color: #121212;
+    --card-border: #ccc;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'JetBrains Mono', monospace;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.switch {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: inline-block;
+    width: 50px;
+    height: 25px;
+}
+
+.switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #333;
+    transition: .4s;
+    border-radius: 25px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 19px;
+    width: 19px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+    transform: translateX(25px);
+}
+
+header {
+    text-align: center;
+    padding: 50px 0;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+#projects {
+    padding: 20px 0;
+}
+
+.project-cards-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    border: 1px solid var(--card-border);
+    padding: 20px;
+    width: 30%;
+    min-width: 250px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+
+.project-card a {
+    color: var(--text-color);
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+.project-card a:hover {
+    color: #2196F3;
+}
+
+#contact {
+    text-align: center;
+    padding: 50px 0;
+}
+
+#contact a {
+    color: var(--text-color);
+    transition: color 0.3s;
+}
+
+#contact a:hover {
+    color: #2196F3;
+}

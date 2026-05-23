@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forest Time | Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Importing JetBrains Mono from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <label class="switch" id="theme-toggle">
+        <input type="checkbox">
+        <span class="slider"></span>
+    </label>
+    <header>
+        <h1>Forest Time</h1>
+        <p>Data Analyst</p>
+    </header>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-cards-container">
+            <div class="project-card">
+                <h3>Sales Analysis</h3>
+                <p>Exploratory data analysis on retail sales trends to identify growth opportunities.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Customer Churn Prediction</h3>
+                <p>Built a predictive model to identify customers at risk of churning.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Dashboard Automation</h3>
+                <p>Automated monthly reporting processes, saving 10 hours of manual work weekly.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: forest.time@example.com</p>
+        <p>LinkedIn: <a href="#">linkedin.com/in/foresttime</a></p>
+        <p>GitHub: <a href="#">github.com/foresttime</a></p>
+    </section>
+    <script>
+        const toggleCheckbox = document.querySelector('#theme-toggle input');
+        toggleCheckbox.addEventListener('change', () => {
+            document.body.classList.toggle('light-mode');
+        });
+    </script>
+</body>
+</html>
